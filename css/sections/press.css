@@ -1,0 +1,69 @@
+.press {
+  background-image: linear-gradient(
+      rgba(125, 102, 66, 0.8),
+      rgba(125, 102, 66, 0.5)
+    ),
+    url(../../assets/images/press-background-image.jpg);
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding-bottom: 8rem;
+}
+
+.press__title {
+  text-align: center;
+  color: var(--white-color);
+  font-weight: 300;
+
+  padding: 10rem 0;
+}
+.press__cards {
+  padding-bottom: 6rem;
+}
+
+.press__card {
+  color: var(--white-color);
+}
+.question__mark {
+  font-size: 4rem;
+}
+.dash {
+  font-size: 2rem;
+}
+.p-name {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 480px) {
+  .press {
+    padding-bottom: 2rem;
+  }
+  .press__title {
+    font-size: 3.5rem;
+    padding: 2.5rem 0;
+  }
+  .press__cards {
+    flex-direction: column;
+  }
+
+  .question__mark {
+    font-size: 2.5rem;
+  }
+  .press__card p {
+    font-size: 0.9rem;
+  }
+}
+
+/* TABLET RESPONSIVE */
+@media screen and (min-width: 480px) and (max-width: 1024px) {
+  .press__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+  }
+}

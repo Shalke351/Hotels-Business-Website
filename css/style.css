@@ -1,0 +1,119 @@
+/* IMPORT FONTS */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* SECTION FILES IMPORT */
+
+@import url(./sections/header.css);
+@import url(./sections/welcome.css);
+@import url(./sections/acomodation.css);
+@import url(./sections/suite.css);
+@import url(./sections/promos.css);
+@import url(./sections/press.css);
+@import url(./sections/footer.css);
+
+/* CSS VARIABLES */
+
+:root {
+  --cormorant-upright: "Cormorant Upright", serif;
+  --roboto-sans: "Roboto", sans-serif;
+
+  --primary-bg-color: #f4f1ed;
+  --secondary-bg-color: #e9ded4;
+  --third-bg-color: #efebe5;
+
+  --black-color: #000000;
+  --white-color: #fff;
+  --dark-gray-brown: #623e2a;
+}
+
+/* RESET & GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--roboto-sans);
+  background-color: var(--primary-bg-color);
+}
+
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+h2 {
+  font-family: var(--cormorant-upright);
+  font-size: 4.5rem;
+}
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.flex-space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.flex-space-around {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* ANIMATIONS CLASSES */
+
+.animate__up {
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+.animate__down {
+  animation: fadeInDown 1.2s ease-out forwards;
+}
+/* KEYFRAMES (ANIMATIONS) */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
